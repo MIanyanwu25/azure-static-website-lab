@@ -1,6 +1,5 @@
 # Lab 01: Hosting Your First Static Website in Azure
 
-**Author:** Jhante Charles  
 **Estimated Time:** 30 Minutes  
 **Difficulty:** 🟢 Beginner
 
